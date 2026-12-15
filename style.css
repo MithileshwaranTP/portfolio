@@ -292,14 +292,6 @@ button { font: inherit; }
 .node-c { background: #347B9E; }
 .node-d { background: #286c62; }
 
-.dcs-line {
-  position: relative;
-  width: 2px;
-  height: 18px;
-  flex-shrink: 0;
-  background: #68C5FF;
-}
-
 .dcs-line::after {
   content: "";
   position: absolute;

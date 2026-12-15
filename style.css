@@ -133,7 +133,7 @@ button { font: inherit; }
 .timeline-company { color: #d9e6f6; font-size: .77rem; font-weight: 700; margin-top: 3px; }.timeline-company span { color: var(--muted-2); font-weight: 400; }
 .timeline-body > p:last-of-type { color: var(--muted); font-size: .76rem; margin-top: 11px; }
 .mini-tags { display: inline-block; margin-top: 12px; }
-.education-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 18px; margin-top: 42px; }
+.education-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 18px; margin-top: 42px; align-items: start;}
 .education-card {position: relative; padding: 27px; border: 1px solid var(--line); background: #0d1a2b; border-radius: 8px; display: flex; flex-direction: column;}
 .education-year { color: var(--accent); font: .62rem "DM Mono",monospace; }
 .education-mark { float: right; color: #6a8eae; font-size: 1.2rem; }

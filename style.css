@@ -205,40 +205,55 @@ button { font: inherit; }
   
 }
 
-/* Improved readability – smaller text elements */
+/* ===== BETTER TEXT READABILITY ===== */
 
-.nav-links a { font-size: .9rem; }
-.eyebrow { font-size: .75rem; }
-.hero-sub { font-size: 1rem; }
-.hero-meta { font-size: .75rem; }
+/* Navigation and small labels */
+.nav-links a { font-size: 1rem; }
+.eyebrow { font-size: .85rem; }
+.project-type { font-size: .85rem; }
+.art-label { font-size: .8rem; }
+.timeline-date { font-size: .82rem; }
+.education-year { font-size: .82rem; }
 
-.metric p { font-size: .85rem; }
+/* Homepage supporting text */
+.hero-sub { font-size: 1.1rem; }
+.hero-meta { font-size: .85rem; }
+.metric p { font-size: .95rem; }
 
-.about-details { font-size: 1rem; }
-.text-link { font-size: .9rem; }
-.section-intro { font-size: 1rem; }
+/* About section */
+.about-details { font-size: 1.08rem; }
+.text-link { font-size: 1rem; }
+.section-intro { font-size: 1.08rem; }
 
-.project-type { font-size: .72rem; }
-.art-label { font-size: .7rem; }
-.dcs-node { font-size: .85rem; }
-.project-content p { font-size: .92rem; }
-.tag-list span, .mini-tags { font-size: .68rem; }
-.confidentiality-note { font-size: .8rem; }
+/* Projects */
+.dcs-node { font-size: .95rem; }
+.project-content p { font-size: 1.05rem; }
+.tag-list span, .mini-tags { font-size: .78rem; }
+.confidentiality-note { font-size: .9rem; }
 
-.expertise-card p { font-size: .9rem; }
-.standards-strip p { font-size: .85rem; }
-.standards-strip small { font-size: .75rem; }
+/* Expertise */
+.expertise-card p { font-size: 1.02rem; }
+.standards-strip p { font-size: .95rem; }
+.standards-strip small { font-size: .85rem; }
 
-.timeline-date { font-size: .72rem; }
-.timeline-company { font-size: .9rem; }
-.timeline-body > p:last-of-type { font-size: .9rem; }
+/* Experience */
+.timeline-company { font-size: 1rem; }
+.timeline-body > p:last-of-type { font-size: 1.02rem; }
 
-.education-year { font-size: .72rem; }
-.education-card p { font-size: .9rem; }
-.education-place { font-size: .82rem; }
+/* Education */
+.education-card p { font-size: 1rem; }
+.education-place { font-size: .9rem; }
 
-.contact-copy { font-size: 1rem; }
-.contact-social { font-size: .9rem; }
+/* Contact and footer */
+.contact-copy { font-size: 1.08rem; }
+.contact-social { font-size: 1rem; }
+.footer-inner p, .back-top { font-size: .85rem; }
 
-.footer-inner p, .back-top { font-size: .78rem; }
-
+/* Mobile readability */
+@media (max-width: 700px) {
+  .hero-sub { font-size: 1.05rem; }
+  .about-details { font-size: 1.02rem; }
+  .project-content p { font-size: 1rem; }
+  .expertise-card p { font-size: .98rem; }
+  .timeline-body > p:last-of-type { font-size: 1rem; }
+}

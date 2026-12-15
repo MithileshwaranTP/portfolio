@@ -267,18 +267,23 @@ button { font: inherit; }
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  gap: 5px;
+  justify-content: flex-start;
+  gap: 0;
 }
 
 .dcs-node {
   width: 75%;
-  padding: 8px 10px;
-  text-align: center;
+  min-height: 29px;
+  padding: 5px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
   border: 1px solid rgba(103,206,255,.55);
   border-radius: 6px;
   color: #fff;
   font: .78rem "DM Mono", monospace;
+  text-align: center;
   box-shadow: 0 0 18px rgba(74,180,255,.1);
 }
 
@@ -290,7 +295,7 @@ button { font: inherit; }
 .dcs-line {
   position: relative;
   width: 2px;
-  height: 13px;
+  height: 18px;
   flex-shrink: 0;
   background: #68C5FF;
 }

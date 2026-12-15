@@ -252,87 +252,22 @@ button { font: inherit; }
   .expertise-card p { font-size: .98rem; }
   .timeline-body > p:last-of-type { font-size: 1rem; }
 }
-/* Align both education cards */
 #education .education-grid {
     align-items: start;
 }
-
 #education .education-card.reveal {
     transform: none;
 }
 
-.dcs-visual {
-  position: absolute;
-  inset: 48px 8% 12px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 0;
-}
-
-.dcs-node {
-  width: 75%;
-  min-height: 29px;
-  padding: 5px 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  border: 1px solid rgba(103,206,255,.55);
-  border-radius: 6px;
-  color: #fff;
-  font: .78rem "DM Mono", monospace;
-  text-align: center;
-  box-shadow: 0 0 18px rgba(74,180,255,.1);
-}
-
+.dcs-visual {position: absolute;inset: 48px 8% 12px;display: flex;flex-direction: column;align-items: center;justify-content: flex-start;gap: 0;}
+.dcs-node {width: 75%;min-height: 29px;padding: 5px 10px;display: flex;align-items: center;justify-content: center;flex-shrink: 0;border: 1px solid rgba(103,206,255,.55);border-radius: 6px;color: #fff;font: .78rem "DM Mono", monospace;text-align: center;box-shadow: 0 0 18px rgba(74,180,255,.1);}
 .node-a { background: #173B60; }
 .node-b { background: #245A83; }
 .node-c { background: #347B9E; }
 .node-d { background: #286c62; }
-
-.dcs-line::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: -3px;
-  width: 6px;
-  height: 6px;
-  border-right: 2px solid #68C5FF;
-  border-bottom: 2px solid #68C5FF;
-  transform: rotate(45deg);
-}
-
-/* IIoT architecture visual */
-.network-visual {
-  position: absolute;
-  inset: 52px 5% 22px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: clamp(6px, 1vw, 12px);
-}
-
-.network-plcs {
-  display: flex;
-  flex-direction: column;
-  gap: 9px;
-  flex-shrink: 0;
-}
-
-.network-node {
-  min-width: 62px;
-  padding: 9px 8px;
-  border: 1px solid rgba(117,220,211,.45);
-  border-radius: 6px;
-  background: #102b3c;
-  color: #c5f9ef;
-  font: .65rem "DM Mono", monospace;
-  text-align: center;
-  white-space: nowrap;
-}
-
+.network-visual {position: absolute;inset: 52px 5% 22px;display: flex;align-items: center;justify-content: center;gap: clamp(6px, 1vw, 12px);}
+.network-plcs {display: flex;flex-direction: column;gap: 9px;flex-shrink: 0;}
+.network-node {min-width: 62px;padding: 9px 8px;border: 1px solid rgba(117,220,211,.45);border-radius: 6px;background: #102b3c;color: #c5f9ef;font: .65rem "DM Mono", monospace;text-align: center;white-space: nowrap;}
 .network-protocol {
   padding: 6px 7px;
   border: 1px dashed rgba(107,224,208,.35);
@@ -343,7 +278,6 @@ button { font: inherit; }
   text-align: center;
   white-space: nowrap;
 }
-
 .network-core {
   width: 70px;
   min-width: 70px;
@@ -360,47 +294,16 @@ button { font: inherit; }
   box-shadow: 0 0 22px rgba(69,225,199,.12);
   text-align: center;
 }
-
-.network-core i {
-  font-size: 1.15rem;
-}
-
-.network-core b {
-  font: .62rem "DM Mono", monospace;
-  letter-spacing: .06em;
-}
-
+.network-core i {font-size: 1.15rem;}
+.network-core b {font: .62rem "DM Mono", monospace;letter-spacing: .06em;}
 /* Compact layout on narrow screens */
 @media (max-width: 420px) {
-  .network-visual {
-    inset-inline: 3%;
-    gap: 5px;
-  }
-
-  .network-node {
-    min-width: 52px;
-    padding: 8px 5px;
-    font-size: .58rem;
-  }
-
-  .network-protocol {
-    padding: 5px 4px;
-    font-size: .49rem;
-  }
-
-  .network-core {
-    width: 58px;
-    min-width: 58px;
-    height: 60px;
-  }
-
-  .network-core i {
-    font-size: 1rem;
-  }
-
-  .network-core b {
-    font-size: .55rem;
-  }
+  .network-visual {inset-inline: 3%;gap: 5px;}
+  .network-node {min-width: 52px;padding: 8px 5px;font-size: .58rem;}
+  .network-protocol {padding: 5px 4px;font-size: .49rem;}
+  .network-core {width: 58px;min-width: 58px;height: 60px;}
+  .network-core i {font-size: 1rem;}
+  .network-core b {font-size: .55rem;}
 }
 
 

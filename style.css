@@ -262,45 +262,49 @@ button { font: inherit; }
 }
 
 .dcs-visual {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0;
-    padding: 8px 0;
+  position: absolute;
+  inset: 48px 8% 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
 }
 
 .dcs-node {
-    width: 75%;
-    padding: 10px;
-    text-align: center;
-    border-radius: 8px;
-    color: #fff;
-    font-size: 12px;
-    font-weight: 600;
+  width: 75%;
+  padding: 8px 10px;
+  text-align: center;
+  border: 1px solid rgba(103,206,255,.55);
+  border-radius: 6px;
+  color: #fff;
+  font: .78rem "DM Mono", monospace;
+  box-shadow: 0 0 18px rgba(74,180,255,.1);
 }
 
 .node-a { background: #173B60; }
 .node-b { background: #245A83; }
 .node-c { background: #347B9E; }
-.node-d { background: #398B78; }
+.node-d { background: #286c62; }
 
 .dcs-line {
-    width: 2px;
-    height: 15px;
-    background: #68C5FF;
-    position: relative;
+  position: relative;
+  width: 2px;
+  height: 13px;
+  flex-shrink: 0;
+  background: #68C5FF;
 }
 
 .dcs-line::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: -3px;
-    width: 6px;
-    height: 6px;
-    border-right: 2px solid #68C5FF;
-    border-bottom: 2px solid #68C5FF;
-    transform: rotate(45deg);
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: -3px;
+  width: 6px;
+  height: 6px;
+  border-right: 2px solid #68C5FF;
+  border-bottom: 2px solid #68C5FF;
+  transform: rotate(45deg);
 }
 
 /* IIoT architecture visual */

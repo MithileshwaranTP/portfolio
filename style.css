@@ -48,8 +48,8 @@ button { font: inherit; }
 .hero-meta i { color: var(--accent); margin-right: 7px; }
 .hero-visual { position: relative; min-height: 430px; display: grid; place-items: center; isolation: isolate; }
 .visual-glow { position: absolute; width: 310px; height: 310px; border-radius: 50%; background: rgba(44,139,220,.19); filter: blur(75px); z-index: -1; }
-.portrait-frame { width: min(330px, 78%); aspect-ratio: 4 / 5; padding: 9px; border: 1px solid rgba(104,197,255,.55); border-radius: 48% 48% 14px 14px; background: linear-gradient(145deg, rgba(91,195,255,.2), rgba(139,140,255,.05)); box-shadow: 0 30px 90px rgba(0,0,0,.35); transform: rotate(2deg); }
-.profile-pic { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; border-radius: inherit; filter: saturate(.9); }
+.portrait-frame {width: min(330px, 78%);aspect-ratio: 1 / 1;padding: 9px;border: 1px solid rgba(104,197,255,.55);border-radius: 50%;overflow: hidden;background: linear-gradient(145deg, rgba(91,195,255,.2), rgba(139,140,255,.05));box-shadow: 0 30px 90px rgba(0,0,0,.35);transform: rotate(0deg);}
+.profile-pic {display: block;width: 100%;height: 100%;object-fit: cover;object-position: center;border-radius: 50%;filter: saturate(.9);}
 .visual-tag { position: absolute; padding: 10px 13px; background: rgba(15,31,51,.9); border: 1px solid var(--line); border-radius: 5px; color: #d8e8f8; font-family: "DM Mono", monospace; font-size: .59rem; letter-spacing: .06em; box-shadow: 0 12px 35px rgba(0,0,0,.2); }
 .tag-top { top: 55px; right: 0; }
 .tag-bottom { bottom: 60px; left: -5px; }

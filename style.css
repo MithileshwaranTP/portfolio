@@ -134,7 +134,7 @@ button { font: inherit; }
 .timeline-body > p:last-of-type { color: var(--muted); font-size: .76rem; margin-top: 11px; }
 .mini-tags { display: inline-block; margin-top: 12px; }
 .education-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 18px; margin-top: 42px; }
-.education-card { position: relative; padding: 27px; border: 1px solid var(--line); background: #0d1a2b; border-radius: 8px; }
+.education-card {position: relative; padding: 27px; border: 1px solid var(--line); background: #0d1a2b; border-radius: 8px; display: flex; flex-direction: column;}
 .education-year { color: var(--accent); font: .62rem "DM Mono",monospace; }
 .education-mark { float: right; color: #6a8eae; font-size: 1.2rem; }
 .education-card h3 { font-size: 1.08rem; line-height: 1.5; margin-top: 24px; max-width: 360px; }

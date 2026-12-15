@@ -265,3 +265,81 @@ button { font: inherit; }
 #education .education-card.reveal {
     transform: none;
 }
+
+.dcs-visual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    padding: 8px 0;
+}
+
+.dcs-node {
+    width: 75%;
+    padding: 10px;
+    text-align: center;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.node-a { background: #173B60; }
+.node-b { background: #245A83; }
+.node-c { background: #347B9E; }
+.node-d { background: #398B78; }
+
+.dcs-line {
+    width: 2px;
+    height: 15px;
+    background: #68C5FF;
+    position: relative;
+}
+
+.dcs-line::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: -3px;
+    width: 6px;
+    height: 6px;
+    border-right: 2px solid #68C5FF;
+    border-bottom: 2px solid #68C5FF;
+    transform: rotate(45deg);
+}
+
+.network-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.network-node, .network-core {
+    padding: 9px 11px;
+    border-radius: 8px;
+    background: rgba(104,197,255,.15);
+    border: 1px solid rgba(104,197,255,.4);
+    font-size: 11px;
+    color: inherit;
+    text-align: center;
+}
+
+.network-core {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.network-link {
+    width: 15px;
+    height: 2px;
+    background: #68C5FF;
+}
+
+.network-protocol {
+    font-size: 9px;
+    color: #68C5FF;
+}

@@ -303,56 +303,103 @@ button { font: inherit; }
     transform: rotate(45deg);
 }
 
-
+/* IIoT architecture visual */
 .network-visual {
-    position: absolute;
-    inset: 40px 5%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
+  position: absolute;
+  inset: 52px 5% 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(6px, 1vw, 12px);
 }
 
 .network-plcs {
-    display: flex;
-    flex-direction: column;
-    gap: 7px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  flex-shrink: 0;
 }
 
-.network-node, .network-core {
-    position: static;
-    transform: none;
-    width: auto;
-    height: auto;
-    padding: 9px;
-    border: 1px solid rgba(117,220,211,.5);
-    border-radius: 7px;
-    background: #102b3c;
-    color: #c5f9ef;
-    font: .65rem "DM Mono", monospace;
-    text-align: center;
-}
-
-.network-core {
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-    min-width: 62px;
-}
-
-.network-link {
-    position: static;
-    transform: none;
-    flex: 0 0 12px;
-    width: 12px;
-    height: 2px;
-    background: #6be0d0;
+.network-node {
+  min-width: 62px;
+  padding: 9px 8px;
+  border: 1px solid rgba(117,220,211,.45);
+  border-radius: 6px;
+  background: #102b3c;
+  color: #c5f9ef;
+  font: .65rem "DM Mono", monospace;
+  text-align: center;
+  white-space: nowrap;
 }
 
 .network-protocol {
-    font: .55rem "DM Mono", monospace;
-    color: #6be0d0;
-    text-align: center;
+  padding: 6px 7px;
+  border: 1px dashed rgba(107,224,208,.35);
+  border-radius: 5px;
+  background: rgba(13,40,52,.65);
+  color: #83e6d5;
+  font: .58rem "DM Mono", monospace;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.network-core {
+  width: 70px;
+  min-width: 70px;
+  height: 66px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid rgba(117,220,211,.55);
+  border-radius: 9px;
+  background: rgba(13,49,60,.9);
+  color: #a4fff0;
+  box-shadow: 0 0 22px rgba(69,225,199,.12);
+  text-align: center;
+}
+
+.network-core i {
+  font-size: 1.15rem;
+}
+
+.network-core b {
+  font: .62rem "DM Mono", monospace;
+  letter-spacing: .06em;
+}
+
+/* Compact layout on narrow screens */
+@media (max-width: 420px) {
+  .network-visual {
+    inset-inline: 3%;
+    gap: 5px;
+  }
+
+  .network-node {
+    min-width: 52px;
+    padding: 8px 5px;
+    font-size: .58rem;
+  }
+
+  .network-protocol {
+    padding: 5px 4px;
+    font-size: .49rem;
+  }
+
+  .network-core {
+    width: 58px;
+    min-width: 58px;
+    height: 60px;
+  }
+
+  .network-core i {
+    font-size: 1rem;
+  }
+
+  .network-core b {
+    font-size: .55rem;
+  }
 }
 
 

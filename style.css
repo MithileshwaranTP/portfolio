@@ -202,4 +202,43 @@ button { font: inherit; }
   #certMenu a { color: var(--text); }
   .cert-home-link { display: none; }
   .carousel-track img { height: 250px; }
+  
 }
+
+/* Improved readability – smaller text elements */
+
+.nav-links a { font-size: .9rem; }
+.eyebrow { font-size: .75rem; }
+.hero-sub { font-size: 1rem; }
+.hero-meta { font-size: .75rem; }
+
+.metric p { font-size: .85rem; }
+
+.about-details { font-size: 1rem; }
+.text-link { font-size: .9rem; }
+.section-intro { font-size: 1rem; }
+
+.project-type { font-size: .72rem; }
+.art-label { font-size: .7rem; }
+.dcs-node { font-size: .85rem; }
+.project-content p { font-size: .92rem; }
+.tag-list span, .mini-tags { font-size: .68rem; }
+.confidentiality-note { font-size: .8rem; }
+
+.expertise-card p { font-size: .9rem; }
+.standards-strip p { font-size: .85rem; }
+.standards-strip small { font-size: .75rem; }
+
+.timeline-date { font-size: .72rem; }
+.timeline-company { font-size: .9rem; }
+.timeline-body > p:last-of-type { font-size: .9rem; }
+
+.education-year { font-size: .72rem; }
+.education-card p { font-size: .9rem; }
+.education-place { font-size: .82rem; }
+
+.contact-copy { font-size: 1rem; }
+.contact-social { font-size: .9rem; }
+
+.footer-inner p, .back-top { font-size: .78rem; }
+

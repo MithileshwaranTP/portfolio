@@ -86,7 +86,6 @@ button { font: inherit; }
 .dcs-visual { position: absolute; inset: 65px 8% 25px; display: flex; align-items: center; justify-content: center; }
 .dcs-node { border: 1px solid rgba(103,206,255,.65); color: #c9efff; background: rgba(8,24,42,.75); border-radius: 6px; padding: 15px 18px; font: .75rem "DM Mono",monospace; box-shadow: 0 0 25px rgba(74,180,255,.12); }
 .node-a { font-size: 1rem; color: white; }
-.dcs-line { width: 12%; height: 1px; background: #55c5ff; box-shadow: 0 0 10px #55c5ff; }
 .dcs-caption { position: absolute; bottom: -7px; color: #7f9ab6; font: .55rem "DM Mono",monospace; letter-spacing: .17em; }
 .art-iiot { background: radial-gradient(circle at 50% 50%, #244a59, #142b3c 60%, #102034); }
 .n1 { top: 4px; left: 13%; }.n2 { top: 4px; right: 12%; }.n3 { bottom: 4px; left: 13%; }.n4 { bottom: 4px; right: 12%; }

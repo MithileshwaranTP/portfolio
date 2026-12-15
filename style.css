@@ -257,3 +257,11 @@ button { font: inherit; }
   .expertise-card p { font-size: .98rem; }
   .timeline-body > p:last-of-type { font-size: 1rem; }
 }
+/* Align both education cards */
+#education .education-grid {
+    align-items: start;
+}
+
+#education .education-card.reveal {
+    transform: none;
+}

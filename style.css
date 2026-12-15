@@ -94,7 +94,7 @@ button { font: inherit; }
 .network-core i { font-size: 1.1rem; }.network-core b { font: .55rem "DM Mono",monospace; }
 .network-node { position: absolute; border: 1px solid rgba(117,220,211,.5); padding: 6px 10px; border-radius: 4px; background: #102b3c; color: #c5f9ef; font: .58rem "DM Mono",monospace; }
 .n1 { top: 4px; left: 13%; }.n2 { top: 4px; right: 12%; }.n3 { bottom: 4px; left: 13%; }.n4 { bottom: 4px; right: 12%; }
-.network-link { position: absolute; left: 50%; top: 50%; width: 37%; height: 1px; background: rgba(107,224,208,.65); transform-origin: left; }
+.network-link { position: absolute; left: 50%; top: 50%; width: 28%; height: 1px; background: rgba(107,224,208,.65); transform-origin: left; }
 .l1 { transform: rotate(215deg); }.l2 { transform: rotate(325deg); }.l3 { transform: rotate(145deg); }.l4 { transform: rotate(35deg); }
 .art-plc { background: radial-gradient(circle at 50% 50%, #403d70, #242644 65%, #151b30); }
 .logic-visual { position: absolute; inset: 70px 7% 45px; display: flex; align-items: center; justify-content: center; gap: 9px; color: #c5c6ff; }
